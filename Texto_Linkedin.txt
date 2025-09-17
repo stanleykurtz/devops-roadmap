@@ -1,0 +1,110 @@
+Como Oficial da Marinha do Brasil, fui fundamental na orientação da minha equipe nos processos de tomada de decisões técnicas e administrativas, garantindo a utilização ideal das melhores práticas, princípios e padrões de software e arquitetura. Auxiliei na gestão de tarefas, incluindo criação, lançamentos e supervisão de sistemas/produtos até a implantação em produção.
+
+Principais atividades e responsabilidades:
+
+- Administração e monitoramento de servidores web e ambientes de banco de dados, com foco em alta disponibilidade, segurança e desempenho dos serviços críticos da Marinha do Brasil.
+
+- Implantação, operação e manutenção da infraestrutura necessária à publicação de sites institucionais, garantindo estabilidade, conformidade e disponibilidade contínua.
+
+- Gestão de sistemas de Tecnologia da Informação e Comunicações (TIC) hospedados no Centro de Dados da Marinha do Brasil (CD-MB), incluindo coordenação de equipe técnica, gerenciamento de projetos de infraestrutura e suporte técnico aos usuários da Marinha.
+
+- Participação ativa na implantação e manutenção de aplicações web corporativas, assegurando aderência a requisitos técnicos e operacionais.
+
+- Monitoramento proativo de aplicações e bases de dados, com atuação em diagnósticos de performance e aplicação de ações corretivas preventivas.
+
+- Padronização e atualização da documentação técnica, cobrindo processos de deploy, backup, recuperação e operação de sistemas.
+
+- Apoio técnico nos processos de licitação e aquisição de soluções de TIC, com atuação direta na fiscalização técnica de contratos, assegurando conformidade com requisitos técnicos, prazos e SLAs.
+
+Principais resultados:
+
+- Migração do ambiente multisites de internet das Organizações Militares da Marinha do Brasil, de Drupal 7 para Drupal 10, aumentando a segurança, acessibilidade e modernização de 146 sites institucionais.
+
+- Manutenção e evolução do Sistema de Controle de Recursos (SCORE 2.0), responsável pela gestão e autenticação única de usuários da Rede de Comunicações Integradas da Marinha (RECIM), reforçando confiabilidade e integração de serviços.
+
+- Apoio estratégico na atualização e gerenciamento do Portal de Serviços da MB, garantindo acesso remoto seguro e estável para usuários da Marinha do Brasil.
+
+- Implementação e gestão do sistema de compartilhamento de arquivos da Marinha, otimizando a colaboração e a troca de informações internas.
+
+- Administração e atualização da plataforma de Web Analytics, possibilitando análise estatística detalhada dos acessos a sites e aplicações da Marinha, fortalecendo a tomada de decisão baseada em dados.
+
+
+Key Achievements:
+
+Migrated the Brazilian Navy’s multi-site internet environment from Drupal 7 to Drupal 10, enhancing security, accessibility, and modernization across 146 institutional websites.
+
+Maintained and improved the Resource Control System (SCORE 2.0), responsible for managing and providing single sign-on authentication for the Navy’s Integrated Communications Network (RECIM), strengthening reliability and service integration.
+
+Provided strategic support in the update and management of the Navy’s Service Portal, ensuring secure and stable remote access for Navy personnel.
+
+Implemented and managed the Navy’s file sharing system, improving collaboration and information exchange across departments.
+
+Administered and updated the Web Analytics platform, enabling detailed statistical analysis of internet and intranet access to Navy websites and applications, supporting data-driven decision-making.
+
+
+
+---------------------------------------
+
+
+Como Oficial da Marinha do Brasil, atuei na orientação de equipes em processos de decisão técnica e administrativa, aplicando as melhores práticas de software e arquitetura. Participei da gestão de sistemas desde a concepção até a implantação em produção, garantindo eficiência e qualidade.
+
+Principais atividades e responsabilidades:
+
+Administração e monitoramento de servidores web e bancos de dados, com foco em alta disponibilidade, segurança e desempenho.
+
+Implantação, operação e manutenção da infraestrutura de publicação dos sites institucionais da Marinha.
+
+Gestão de sistemas de TIC hospedados no Centro de Dados da Marinha (CD-MB), incluindo coordenação de equipes, projetos de infraestrutura e suporte técnico.
+
+Implantação e manutenção de aplicações web corporativas, assegurando conformidade técnica e operacional.
+
+Monitoramento proativo de sistemas, com diagnósticos de performance e ações corretivas.
+
+Elaboração e atualização de documentação técnica (deploy, backup, recuperação e operação).
+
+Apoio técnico em licitações e fiscalização de contratos de TIC.
+
+Principais resultados:
+
+Migração do ambiente multisites de internet da Marinha de Drupal 7 para Drupal 10, aumentando a segurança e acessibilidade de 146 sites institucionais.
+
+Evolução do Sistema de Controle de Recursos (SCORE 2.0), responsável pela autenticação única de usuários na RECIM, reforçando confiabilidade e integração.
+
+Atualização e gestão do Portal de Serviços da Marinha, garantindo acesso remoto seguro e estável.
+
+Implementação do sistema de compartilhamento de arquivos da Marinha, otimizando a colaboração interna.
+
+Administração da plataforma de Web Analytics, permitindo análises estatísticas detalhadas e fortalecendo a tomada de decisão baseada em dados.
+
+
+--------------------------------------------
+
+As an Officer of the Brazilian Navy, I guided technical teams in decision-making processes, applying best practices in software, architecture, and IT governance. I contributed to the full lifecycle of systems, from design to deployment, ensuring efficiency, security, and reliability.
+
+Key responsibilities:
+
+Administration and monitoring of web servers and database environments with a focus on high availability, security, and performance.
+
+Deployment, operation, and maintenance of the infrastructure required for publishing the Navy’s institutional websites.
+
+Management of IT and Communications (ICT) systems hosted at the Navy Data Center (CD-MB), including team coordination, infrastructure projects, and user support.
+
+Implementation and maintenance of corporate web applications, ensuring compliance with technical and operational requirements.
+
+Proactive monitoring of applications and databases, diagnosing performance issues, and applying corrective measures.
+
+Preparation and updating of technical documentation (deployment, backup, recovery, and operations).
+
+Technical support in ICT procurement processes and contract oversight.
+
+Key achievements:
+
+Migrated the Navy’s multisite internet environment from Drupal 7 to Drupal 10, enhancing security and accessibility across 146 institutional websites.
+
+Maintained and evolved the Resource Control System (SCORE 2.0), responsible for single sign-on authentication in the Navy’s Integrated Communications Network (RECIM), reinforcing reliability and integration.
+
+Updated and managed the Navy’s Service Portal, ensuring secure and stable remote access for personnel.
+
+Implemented the Navy’s file sharing system, improving collaboration and internal information exchange.
+
+Administered and updated the Web Analytics platform, enabling detailed statistical analysis of access to Navy websites and applications, strengthening data-driven decision-making.
